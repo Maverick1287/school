@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "student_id": 1,
+    "assignment_id": 1,
+    "points_earned": 85,
+    "max_points": 100,
+    "percentage": 85,
+    "letter_grade": "B",
+    "feedback": "Good work! Minor errors in completing the square method.",
+    "graded_by": 2,
+    "graded_at": "2025-10-21T07:16:10.793Z",
+    "status": "graded"
+  },
+  {
+    "id": 2,
+    "student_id": 2,
+    "assignment_id": 1,
+    "points_earned": 92,
+    "max_points": 100,
+    "percentage": 92,
+    "letter_grade": "A",
+    "feedback": "Excellent work! Great understanding of quadratic equations.",
+    "graded_by": 2,
+    "graded_at": "2025-10-21T07:20:10.672Z",
+    "status": "graded"
+  },
+  {
+    "id": 3,
+    "student_id": 2,
+    "assignment_id": 2,
+    "points_earned": 100,
+    "max_points": 150,
+    "percentage": 66.66666666666666,
+    "letter_grade": "D",
+    "feedback": "Good work",
+    "graded_by": 2,
+    "graded_at": "2025-10-21T07:26:37.736Z",
+    "status": "graded"
+  },
+  {
+    "id": 4,
+    "student_id": 1,
+    "assignment_id": 3,
+    "points_earned": 72,
+    "max_points": 75,
+    "percentage": 96,
+    "letter_grade": "A",
+    "feedback": "",
+    "graded_by": 2,
+    "graded_at": "2025-10-22T07:37:45.973Z",
+    "status": "graded"
+  }
+]

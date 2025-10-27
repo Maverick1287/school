@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "user_id": 2,
+    "employee_id": "T001",
+    "department": "Music"
+  },
+  {
+    "id": 2,
+    "user_id": 3,
+    "employee_id": "T002",
+    "department": "English"
+  },
+  {
+    "id": 3,
+    "user_id": 8,
+    "employee_id": "T003",
+    "department": "Mathematics",
+    "hire_date": "2025-10-22T08:07:28.816Z"
+  },
+  {
+    "id": 4,
+    "user_id": 9,
+    "employee_id": "T004",
+    "department": "PE",
+    "hire_date": "2025-10-22T08:08:05.582Z"
+  }
+]

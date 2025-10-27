@@ -1,0 +1,43 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: school-backend-dev
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./server:/app/server
+      - ./server/data:/app/server/data
+    environment:
+      - NODE_ENV=development
+      - PORT=5000
+    networks:
+      - school-network
+    restart: unless-stopped
+    command: npm run server
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend.dev
+    container_name: school-frontend-dev
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./client:/app
+      - /app/node_modules
+    environment:
+      - CHOKIDAR_USEPOLLING=true
+      - REACT_APP_API_URL=http://localhost:5000
+    depends_on:
+      - backend
+    networks:
+      - school-network
+    restart: unless-stopped
+
+networks:
+  school-network:
+    driver: bridge

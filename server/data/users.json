@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "email": "admin@school.com",
+    "password": "$2a$10$XPww4e7ZhBBbyxEqPD/9/O781.7bghPpxZ0Q2aHR5QYAp9aOOf8HO",
+    "role": "admin",
+    "first_name": "Admin",
+    "last_name": "User"
+  },
+  {
+    "id": 2,
+    "username": "teacher1",
+    "email": "teacher1@school.com",
+    "password": "$2a$10$XPww4e7ZhBBbyxEqPD/9/O781.7bghPpxZ0Q2aHR5QYAp9aOOf8HO",
+    "role": "teacher",
+    "first_name": "John",
+    "last_name": "Smith"
+  },
+  {
+    "id": 3,
+    "username": "teacher2",
+    "email": "teacher2@school.com",
+    "password": "$2a$10$XPww4e7ZhBBbyxEqPD/9/O781.7bghPpxZ0Q2aHR5QYAp9aOOf8HO",
+    "role": "teacher",
+    "first_name": "Jane",
+    "last_name": "Doe"
+  },
+  {
+    "id": 4,
+    "username": "student1",
+    "email": "student1@school.com",
+    "password": "$2a$10$XPww4e7ZhBBbyxEqPD/9/O781.7bghPpxZ0Q2aHR5QYAp9aOOf8HO",
+    "role": "student",
+    "first_name": "Alice",
+    "last_name": "Johnson"
+  },
+  {
+    "id": 5,
+    "username": "student2",
+    "email": "student2@school.com",
+    "password": "$2a$10$XPww4e7ZhBBbyxEqPD/9/O781.7bghPpxZ0Q2aHR5QYAp9aOOf8HO",
+    "role": "student",
+    "first_name": "Bob",
+    "last_name": "Wilson"
+  },
+  {
+    "id": 6,
+    "username": "parent1",
+    "email": "parent1@school.com",
+    "password": "$2a$10$XPww4e7ZhBBbyxEqPD/9/O781.7bghPpxZ0Q2aHR5QYAp9aOOf8HO",
+    "role": "parent",
+    "first_name": "Mary",
+    "last_name": "Johnson"
+  },
+  {
+    "id": 7,
+    "username": "parent2",
+    "email": "parent2@school.com",
+    "password": "$2a$10$XPww4e7ZhBBbyxEqPD/9/O781.7bghPpxZ0Q2aHR5QYAp9aOOf8HO",
+    "role": "parent",
+    "first_name": "David",
+    "last_name": "Wilson"
+  },
+  {
+    "id": 8,
+    "first_name": "Jerry ",
+    "last_name": "Bobwell",
+    "email": "teacher3@school.com",
+    "password": "$2a$10$FOJO2lZeZcax8AXyrPyEaufO0BJXDMfct1Io.gHn9R3uNoMJfp8l2",
+    "role": "teacher",
+    "created_at": "2025-10-22T08:07:28.815Z"
+  },
+  {
+    "id": 9,
+    "first_name": "Tea",
+    "last_name": "Bobwell",
+    "email": "teacher4@school.com",
+    "password": "$2a$10$4sYBLXUmrUEHpmgtE0dWt..uBvnXv.rk6.Jb7/mLy56OCWHsAnjom",
+    "role": "teacher",
+    "created_at": "2025-10-22T08:08:05.582Z"
+  }
+]

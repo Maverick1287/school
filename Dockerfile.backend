@@ -1,0 +1,17 @@
+FROM node:18-alpine
+
+WORKDIR /app
+
+# Copy package files
+COPY package*.json ./
+RUN npm install
+
+# Copy server files
+COPY server/ ./server/
+
+# Create data directory for database
+RUN mkdir -p /app/server/data
+
+EXPOSE 5000
+
+CMD ["npm", "run", "server"]

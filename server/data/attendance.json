@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "student_id": 1,
+    "class_id": 1,
+    "date": "2024-10-20",
+    "status": "present",
+    "notes": "On time",
+    "recorded_by": 1
+  },
+  {
+    "id": 2,
+    "student_id": 1,
+    "class_id": 1,
+    "date": "2025-10-20",
+    "status": "late",
+    "notes": "",
+    "recorded_by": 1
+  },
+  {
+    "id": 3,
+    "student_id": 2,
+    "class_id": 3,
+    "date": "2025-10-20",
+    "status": "absent",
+    "notes": "",
+    "recorded_by": 1
+  },
+  {
+    "id": 4,
+    "student_id": 1,
+    "class_id": 1,
+    "date": "2025-10-21",
+    "status": "absent",
+    "notes": "",
+    "recorded_by": 1
+  },
+  {
+    "id": 5,
+    "student_id": 1,
+    "class_id": 1,
+    "date": "2024-10-21",
+    "status": "present",
+    "notes": "Test attendance",
+    "recorded_by": 1
+  },
+  {
+    "id": 6,
+    "student_id": 2,
+    "class_id": 3,
+    "date": "2025-10-21",
+    "status": "early",
+    "notes": "",
+    "recorded_by": 1
+  },
+  {
+    "id": 7,
+    "student_id": 1,
+    "class_id": 1,
+    "date": "2025-10-22",
+    "status": "present",
+    "notes": "",
+    "recorded_by": 1
+  },
+  {
+    "id": 8,
+    "student_id": 2,
+    "class_id": 3,
+    "date": "2025-10-22",
+    "status": "early",
+    "notes": "",
+    "recorded_by": 1
+  }
+]

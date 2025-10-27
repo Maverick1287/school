@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "class_id": 1,
+    "name": "Algebra II Chapter 5 Quiz",
+    "description": "Quiz covering quadratic equations and graphing",
+    "assignment_type": "quiz",
+    "max_points": 50,
+    "due_date": "2024-10-25",
+    "created_date": "2024-10-20",
+    "status": "published"
+  },
+  {
+    "id": 2,
+    "class_id": 1,
+    "name": "Quadratic Functions Homework",
+    "description": "Complete problems 1-20 on page 245",
+    "assignment_type": "homework",
+    "max_points": 25,
+    "due_date": "2024-10-22",
+    "created_date": "2024-10-18",
+    "status": "published"
+  },
+  {
+    "id": 3,
+    "class_id": 2,
+    "name": "Shakespeare Sonnet Analysis",
+    "description": "Analyze Sonnet 18 and write a 2-page essay",
+    "assignment_type": "project",
+    "max_points": 100,
+    "due_date": "2024-10-30",
+    "created_date": "2024-10-15",
+    "status": "published"
+  },
+  {
+    "id": 4,
+    "class_id": 2,
+    "name": "Vocabulary Quiz #3",
+    "description": "Quiz on vocabulary words from chapters 5-7",
+    "assignment_type": "quiz",
+    "max_points": 30,
+    "due_date": "2024-10-24",
+    "created_date": "2024-10-19",
+    "status": "published"
+  },
+  {
+    "id": 5,
+    "class_id": 3,
+    "name": "Calculus Midterm Exam",
+    "description": "Comprehensive exam covering derivatives and limits",
+    "assignment_type": "exam",
+    "max_points": 150,
+    "due_date": "2024-11-05",
+    "created_date": "2024-10-10",
+    "status": "published"
+  }
+]

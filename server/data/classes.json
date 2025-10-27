@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Algebra II",
+    "subject": "Mathematics",
+    "teacher_id": 1,
+    "grade_level": "10",
+    "room_number": "Room 101"
+  },
+  {
+    "id": 2,
+    "name": "English Literature",
+    "subject": "English",
+    "teacher_id": 2,
+    "grade_level": "10",
+    "room_number": "Room 102"
+  },
+  {
+    "id": 3,
+    "name": "Advanced Math",
+    "subject": "Mathematics",
+    "teacher_id": 1,
+    "grade_level": "11",
+    "room_number": "Room 103"
+  },
+  {
+    "id": 5,
+    "name": "Math 101",
+    "subject": "Math",
+    "grade_level": "9",
+    "room_number": "102",
+    "teacher_id": 1
+  },
+  {
+    "id": 6,
+    "name": "Math 30-1",
+    "subject": "Math",
+    "grade_level": "12",
+    "room_number": "102",
+    "teacher_id": 1
+  },
+  {
+    "id": 7,
+    "name": "Math 30-1",
+    "subject": "Math",
+    "grade_level": "12",
+    "room_number": "102",
+    "teacher_id": 1
+  },
+  {
+    "id": 8,
+    "name": "Advanced Physics",
+    "subject": "Physics",
+    "grade_level": "12",
+    "room_number": "Room 301",
+    "section": "A",
+    "semester": "Fall",
+    "year": 2024,
+    "capacity": 30,
+    "credits": 3,
+    "description": "Advanced physics course covering quantum mechanics and relativity",
+    "teacher_id": 1
+  },
+  {
+    "id": 9,
+    "name": "Test Class",
+    "subject": "Test Subject",
+    "grade_level": "9",
+    "room_number": "Room 999",
+    "section": "A",
+    "semester": "Fall",
+    "year": 2024,
+    "capacity": 25,
+    "credits": 3,
+    "description": "Test class for verification",
+    "teacher_id": 1
+  },
+  {
+    "id": 10,
+    "name": "Math",
+    "subject": "Math",
+    "grade_level": "12",
+    "room_number": "101",
+    "section": "Period 2",
+    "semester": "Fall",
+    "year": 2025,
+    "capacity": 12,
+    "credits": null,
+    "description": null,
+    "teacher_id": 1
+  }
+]
